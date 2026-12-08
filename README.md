@@ -193,6 +193,7 @@ The community maintained data sources that the rest of the ecosystem depends on.
 - [PricePerToken](https://pricepertoken.com) - Comparison and leaderboards across 300+ models.
 - [TokenCost App](https://tokencost.app) - Leaderboard with quality versus cost scoring.
 - [CostGoat](https://costgoat.com) - Closed source. Desktop app for tracking OpenRouter and multi provider spend in real time.
+- [TokenMeter](https://rabayid.com) - Free calculator that prices a monthly workload across 49 models using list prices, including cached-input and cache-write rates and the higher rate that applies above a long-context threshold, so you compare real monthly cost rather than price per token.
 
 ## Cost Aware Serving Research
 
