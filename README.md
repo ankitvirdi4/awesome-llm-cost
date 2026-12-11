@@ -191,6 +191,7 @@ The community maintained data sources that the rest of the ecosystem depends on.
 - [Claude Tokenizer](https://claude-tokenizer.vercel.app/) - Community built tokenizer that uses the official Anthropic API.
 - [LiteLLM Pricing Calculator](https://docs.litellm.ai/docs/proxy/cost_tracking) - Cost estimate endpoint built into the LiteLLM proxy that forecasts spend from expected token usage and request volume.
 - [PricePerToken](https://pricepertoken.com) - Comparison and leaderboards across 300+ models.
+- [Prompt Caching Calculator](https://www.hassandev.me/tools/prompt-caching-calculator) - Closed source. Free browser calculator that compares monthly cost with and without prompt caching for Claude, OpenAI and Gemini and shows the cache hit rate where caching breaks even.
 - [TokenCost App](https://tokencost.app) - Leaderboard with quality versus cost scoring.
 - [CostGoat](https://costgoat.com) - Closed source. Desktop app for tracking OpenRouter and multi provider spend in real time.
 
