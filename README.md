@@ -42,6 +42,7 @@ Tools that show you where your tokens go and let you set limits before the bill 
 - [TruLens](https://github.com/truera/trulens) - Evaluation first observability, strong for RAG.
 - [PostHog LLM Observability](https://github.com/PostHog/posthog) - LLM observability inside the broader PostHog product analytics platform.
 - [SigNoz](https://github.com/SigNoz/signoz) - OpenTelemetry native APM with LLM observability features.
+- [onism](https://github.com/nmayp/onism) - offline cli that reads ai usage history (coding-agent sessions, chat exports, api and trace logs) and suggests which tasks to keep hosted, move to a cheaper api or run on a local open-weight model.
 
 ### Commercial
 
