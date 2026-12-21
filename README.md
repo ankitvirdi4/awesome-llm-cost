@@ -73,6 +73,7 @@ Sit between your app and providers. Pick the right model for each request based 
 ### Gateways and proxies
 
 - [LiteLLM](https://github.com/BerriAI/litellm) - The reference open source LLM proxy. 100+ providers behind one OpenAI compatible API, with budgets, virtual keys, fallbacks, and spend logging.
+- [Manifest](https://github.com/mnfst/llm-gateway) - An open-source LLM gateway with fallback routing tiers, per-key spending limits, and request cost logging.
 - [Portkey](https://github.com/Portkey-AI/gateway) - AI gateway with semantic caching, guardrails, programmable routing, and observability. Self hostable or managed.
 - [OpenRouter](https://openrouter.ai) - Closed source. 300+ models behind one API key with cache aware routing and prompt caching.
 - [Helicone AI Gateway](https://github.com/Helicone/ai-gateway) - Rust based gateway with low overhead, built in caching, and load balancing.
