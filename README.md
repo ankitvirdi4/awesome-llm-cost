@@ -193,6 +193,7 @@ The community maintained data sources that the rest of the ecosystem depends on.
 - [PricePerToken](https://pricepertoken.com) - Comparison and leaderboards across 300+ models.
 - [TokenCost App](https://tokencost.app) - Leaderboard with quality versus cost scoring.
 - [CostGoat](https://costgoat.com) - Closed source. Desktop app for tracking OpenRouter and multi provider spend in real time.
+- [Calcaas](https://calcaas.com/llm-cost-calculator) - Closed source. Browser calculator that estimates LLM cost per request and per month, and the price to charge at a 70% margin.
 
 ## Cost Aware Serving Research
 
