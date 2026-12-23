@@ -193,6 +193,7 @@ The community maintained data sources that the rest of the ecosystem depends on.
 - [PricePerToken](https://pricepertoken.com) - Comparison and leaderboards across 300+ models.
 - [TokenCost App](https://tokencost.app) - Leaderboard with quality versus cost scoring.
 - [CostGoat](https://costgoat.com) - Closed source. Desktop app for tracking OpenRouter and multi provider spend in real time.
+- [alexi.sh LLM API Cost Calculator](https://alexi.sh/tools/llm-cost-calculator) - Free browser calculator that estimates the monthly bill for OpenAI, Claude, Gemini, DeepSeek and Mistral models from tokens per request and requests per day, with editable per model prices.
 
 ## Cost Aware Serving Research
 
